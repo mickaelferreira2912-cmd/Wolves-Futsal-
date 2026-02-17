@@ -1,0 +1,7 @@
+{
+  "name": "WOLVES FUTSAL",
+  "description": "A professional futsal statistics management application with real-time match tracking and player rankings.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
